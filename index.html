@@ -1,0 +1,442 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>K. Arudhra – BNYS, Yoga &amp; Naturopathy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Montserrat:wght@100..900&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(224, 224, 224, 0.5);
+        }
+        @keyframes subtle-float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-anim {
+            animation: subtle-float 6s ease-in-out infinite;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#516161",
+                        "surface-variant": "#e1e3e4",
+                        "on-tertiary-container": "#2e3e3e",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#4db6ac",
+                        "outline": "#6d7a77",
+                        "surface": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "on-primary-fixed": "#00201d",
+                        "on-background": "#191c1d",
+                        "on-secondary-fixed": "#111d23",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-fixed": "#d4e6e5",
+                        "on-primary-container": "#00433f",
+                        "surface-container": "#edeeef",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#bdc9c6",
+                        "primary-fixed-dim": "#71d7cd",
+                        "secondary-fixed-dim": "#bbc8d0",
+                        "on-tertiary-fixed": "#0e1e1e",
+                        "secondary-fixed": "#d7e4ec",
+                        "on-tertiary-fixed-variant": "#3a4a49",
+                        "primary-fixed": "#8ef4e9",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#00504a",
+                        "primary": "#006a63",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-container": "#5a666d",
+                        "background": "#f8f9fa",
+                        "inverse-primary": "#71d7cd",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#006a63",
+                        "secondary": "#546067",
+                        "surface-container-low": "#f3f4f5",
+                        "tertiary-fixed-dim": "#b8cac9",
+                        "inverse-surface": "#2e3132",
+                        "secondary-container": "#d7e4ec",
+                        "on-surface-variant": "#3d4947",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#3c494f",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#98a9a8",
+                        "on-surface": "#191c1d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "xl": "80px",
+                        "container-max": "1200px",
+                        "lg": "48px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Montserrat"],
+                        "label-md": ["Inter"],
+                        "headline-sm": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm font-semibold text-primary">
+                K. Arudhra – BNYS, Yoga &amp; Naturopathy
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-primary border-b-2 border-primary pb-1 transition-all duration-300" href="#home">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#skills">Skills</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#projects">Projects</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+<a class="ml-4 bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:opacity-90 active:scale-95 transition-all" href="#contact">Get in Touch</a>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="min-h-screen flex items-center pt-20" id="home">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div>
+<h1 class="font-display-lg text-display-lg text-primary mb-2">K. Arudhra</h1>
+<h2 class="font-headline-md text-headline-md text-secondary mb-6">BNYS Graduate – Yoga &amp; Naturopathy</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-4 leading-relaxed">
+                        Aspiring clinical naturopathy &amp; yoga physician focused on evidence-based integrative care. 
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant/80 mb-xl max-w-lg">
+                        Anticipated graduation in May 2026. Passionate about applying clinical precision to traditional modalities to bridge the gap between holistic wellness and modern medicine.
+                    </p>
+<div class="flex gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-md hover:opacity-90 transition-all flex items-center gap-2" href="#projects">
+                            View my work
+                            <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="border border-primary text-primary px-8 py-4 rounded-lg font-label-md hover:bg-primary/5 transition-all" href="#contact">
+                            Clinical Inquiry
+                        </a>
+</div>
+</div>
+<div class="relative flex justify-center">
+<div class="w-full max-w-[480px] aspect-[4/5] rounded-[2rem] overflow-hidden bg-surface-container-high relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional portrait of K. Arudhra, a BNYS practitioner, wearing glasses and a traditional clinical attire, presented in a clean and trustworthy manner." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEQd9Y5PkDnZ8WAz_u2PehGhcj1Hide8u9fc-1xH6gRTV5ZV0o_2cWWJ0pDkL2xtqKbom6WlldTM1Z9dN91GTugT4FgLfDRW6nPFCAQl0oNDd7OQLn353sPT7pAlQJPVuNcxd9bUb0L6UD96H2JV8_n5CLU0WT93594mSTBq5RU4QejXRWNbPAzhGLDt0wAQRAQgW5zWp7BNDD1EdkoTFlicMj8jNQOGl5IFJqC6a3SoC2JZeN3hd3HDMaqMcyzII9_g">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -bottom-6 -left-6 w-32 h-32 bg-primary-container rounded-full opacity-20 blur-2xl float-anim"></div>
+<div class="absolute -top-6 -right-6 w-48 h-48 bg-secondary-container rounded-full opacity-30 blur-3xl float-anim" style="animation-delay: -3s;"></div>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-xl bg-surface-container-low" id="about">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="max-w-3xl mx-auto text-center space-y-md">
+<span class="text-primary font-label-md tracking-widest uppercase">My Philosophy</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Integrating Ancient Wisdom with Modern Clinical Excellence</h3>
+<div class="p-xl bg-surface-container-lowest rounded-xl border border-outline-variant/30 shadow-sm relative">
+<span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-4 py-1 rounded-full text-[12px] font-label-md">Clinical Mindset</span>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            As a dedicated BNYS practitioner, I believe in treating the whole person, not just the symptoms. My approach is rooted in the "Vis Medicatrix Naturae"—the healing power of nature—tempered by rigorous clinical assessment. I am committed to patient-centered, ethical care, ensuring every treatment plan is as unique as the individual receiving it.
+                        </p>
+<div class="pt-8 border-t border-outline-variant/30 mt-8 flex flex-wrap justify-center gap-xl text-on-surface-variant/60 font-label-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">cake</span>
+                                Born: 21 October 2000
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+                                Ethical Practitioner
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">medical_services</span>
+                                BNYS Trainee
+                            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills & Interests Section -->
+<section class="py-xl" id="skills">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col items-center mb-xl">
+<h2 class="font-headline-md text-headline-md text-primary text-center mb-2">Core Competencies</h2>
+<div class="w-20 h-1 bg-primary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Clinical Skills -->
+<div class="p-8 rounded-xl border border-outline-variant/30 hover:border-primary/30 transition-all group">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">clinical_notes</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-4">Clinical Skills</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container text-on-surface-variant px-3 py-1 rounded-full text-label-md">Diagnostic Assessment</span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-1 rounded-full text-label-md">Pathology Review</span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-1 rounded-full text-label-md">Vitals Monitoring</span>
+<span class="bg-surface-container text-on-surface-variant px-3 py-1 rounded-full text-label-md">Clinical Charting</span>
+</div>
+</div>
+<!-- Therapeutic Modalities -->
+<div class="p-8 rounded-xl border border-outline-variant/30 hover:border-primary/30 transition-all group">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">self_care</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-4">Therapeutic Modalities</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-md">Yoga Therapy</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-md">Hydrotherapy</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-md">Clinical Nutrition</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-md">Acupuncture</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-md">Manual Therapy</span>
+</div>
+</div>
+<!-- Professional Interests -->
+<div class="p-8 rounded-xl border border-outline-variant/30 hover:border-primary/30 transition-all group">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-4">Professional Interests</h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-md">Lifestyle Medicine</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-md">Integrative Oncology</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-md">Public Health</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-md">Mental Health Yoga</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects & Research Works -->
+<section class="py-xl bg-surface-container" id="projects">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col items-center mb-xl text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Research &amp; Case Studies</h2>
+<p class="font-body-md text-on-surface-variant max-w-xl">Evidence-based investigations and clinical reports conducted during my BNYS journey.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Project 1 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col sm:flex-row">
+<div class="sm:w-1/3 h-48 sm:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A clinical close-up showing a high-tech sphygmomanometer and a person peacefully practicing deep breathing in the background. The lighting is bright and clinical with professional medical gear visible on a clean white desk. The color palette emphasizes clean teals and soft greys, conveying a serious but compassionate medical environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPIBkaOmKI4rPAu0gtHKZiDvmHIxmseJ3M6Ct58XCPWwZHuV7cGqiWYIaKkFhBqkiWsOXLiULzFtgTheHuub0diXu2rqTS-VF0BWH5r2rDvDs1QAyq3iRRq06XYR0qS-bGsRAcz-l7iMDa_QoJsX2-gJ8sQg4f1ZSNjBeslZA5EruJfvNEJXQduap23YSL2Kmee2sdcaagLEufpqn60Djump59ZsMNwvwlNEFeHPbrGGtuJaMdt1QG">
+</div>
+<div class="p-8 sm:w-2/3 flex flex-col">
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] uppercase font-bold tracking-widest text-primary bg-primary/10 px-2 py-0.5 rounded">Case Study</span>
+<span class="text-[10px] uppercase font-bold tracking-widest text-secondary bg-secondary/10 px-2 py-0.5 rounded">Hypertension</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm mb-4 leading-snug">Yoga &amp; Lifestyle Modification in Hypertension</h5>
+<p class="font-body-md text-on-surface-variant/80 mb-6 line-clamp-3">A systematic review of non-pharmacological interventions in Grade 1 hypertensive patients over 12 weeks.</p>
+<a class="mt-auto text-primary font-label-md flex items-center gap-1 hover:underline" href="#">
+                                Read Abstract
+                                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col sm:flex-row">
+<div class="sm:w-1/3 h-48 sm:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A minimalist scientific layout featuring different varieties of sprouts and seeds in glass petri dishes on a clean white laboratory table. Soft afternoon light filters through a window, highlighting the textures of the seeds. The aesthetic is extremely clean and organized, suggesting rigorous research in clinical nutrition and naturopathic dietetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTPZz_7SdDMPEcuqWhBpRUcFEHkEq6BrKXB0LwGKXerFUeW2aAMe-i7zKYEBOxZ2v9-9qLalstx4zQB3oqd0qJdbD4rv7LwF-hh64XZNJ7ff80Zi_N2k4rOGgntOIwbv1ttBOFHwTE-_bDZTrhQ43P51QGRnMYlief1JBJcTgrd-PGbTHAqN8_24uCisf3TpURwdv5oGXGpm-jba5CfJzoJqUBqzRYc3PfGaiFprbYCBMuY-B9hdvY">
+</div>
+<div class="p-8 sm:w-2/3 flex flex-col">
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] uppercase font-bold tracking-widest text-primary bg-primary/10 px-2 py-0.5 rounded">Research</span>
+<span class="text-[10px] uppercase font-bold tracking-widest text-secondary bg-secondary/10 px-2 py-0.5 rounded">Nutrition</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm mb-4 leading-snug">Efficacy of Whole-Food Plant-Based Diets in T2DM Management</h5>
+<p class="font-body-md text-on-surface-variant/80 mb-6 line-clamp-3">Analyzing glycemic control improvements through standardized naturopathic nutritional protocols.</p>
+<a class="mt-auto text-primary font-label-md flex items-center gap-1 hover:underline" href="#">
+                                View Data
+                                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col sm:flex-row">
+<div class="sm:w-1/3 h-48 sm:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A serene scene depicting a copper pot pouring water into a stone vessel, a common image in hydrotherapy and Ayurvedic treatments. The water is crystalline and sparkling under soft, diffuse lighting. The surrounding environment is a high-end spa or clinic with smooth stone surfaces and organic green accents. The mood is deeply tranquil and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQlUskuZOxTSBYUX_w3E9798Z1zMEojvnsXihn1r5rHsAFEcZ1I1fC6jqNs9kRZKwZ9hui6-mUtR2oQ0qH5n7odw69AwdMsS3uTrpIhTlgW0nFKzO2DuKtRYFzbJEKQR6mjIs9PlrtgRwB0uAtaxdvSd5yZv04eOTWcaU0n4Y6lbCvri3RPHOedL0KynbX983Z4n1QPFmmgayhOz328VcgPLvuJRt6nrGZiXwKB3tcyUx61JKqCAEa">
+</div>
+<div class="p-8 sm:w-2/3 flex flex-col">
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] uppercase font-bold tracking-widest text-primary bg-primary/10 px-2 py-0.5 rounded">Clinical Protocol</span>
+<span class="text-[10px] uppercase font-bold tracking-widest text-secondary bg-secondary/10 px-2 py-0.5 rounded">Hydrotherapy</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm mb-4 leading-snug">Standardizing Neutral Immersion Baths for Anxiety Disorders</h5>
+<p class="font-body-md text-on-surface-variant/80 mb-6 line-clamp-3">A protocol development project for optimizing temperature and duration for maximum parasympathetic activation.</p>
+<a class="mt-auto text-primary font-label-md flex items-center gap-1 hover:underline" href="#">
+                                View Protocol
+                                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col sm:flex-row">
+<div class="sm:w-1/3 h-48 sm:h-auto overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A top-down view of an acupuncture set on a clean linen cloth, with a few smooth river stones and a single orchid. The composition is artistic and minimalist, shot with a shallow depth of field. The color palette is composed of natural whites, soft browns, and a subtle touch of purple, embodying a calm, clinical, and holistic atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqwaPxQzgE3gyNs7pHlyfpseiv_kyPh64U0WDFYXIcx3wv_aTasORptIdobR6NtiJGctQljCEHVm3VdNqPGw4FAEy1dZJpvOc6Don7SEIg7zJLZRfNUVEdN22UQFCIxjGNW6feqLUhf22hNwPDBo3DGT6LlNYEBv_Gcm918pe8CC_S3rhyo3tTzcdzthzOHMygLQuxhKQtbx4MEiT64nXAGI1A5y7FJj8ABqmuZahbPR-4QELl78Yp">
+</div>
+<div class="p-8 sm:w-2/3 flex flex-col">
+<div class="flex gap-2 mb-4">
+<span class="text-[10px] uppercase font-bold tracking-widest text-primary bg-primary/10 px-2 py-0.5 rounded">Review</span>
+<span class="text-[10px] uppercase font-bold tracking-widest text-secondary bg-secondary/10 px-2 py-0.5 rounded">Acupuncture</span>
+</div>
+<h5 class="font-headline-sm text-headline-sm mb-4 leading-snug">Integrated Management of Low Back Pain</h5>
+<p class="font-body-md text-on-surface-variant/80 mb-6 line-clamp-3">Comparative study between isolated acupuncture treatments and yoga-acupuncture combined therapies.</p>
+<a class="mt-auto text-primary font-label-md flex items-center gap-1 hover:underline" href="#">
+                                Read Review
+                                <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-xl" id="contact">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-xl">
+<div class="space-y-md">
+<h2 class="font-headline-md text-headline-md text-primary">Get in Touch</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl">
+                            I am currently open to clinical opportunities, research collaborations, and practice residencies. Let's discuss how we can advance evidence-based holistic care.
+                        </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h6 class="font-label-md text-primary uppercase">Location</h6>
+<p class="text-on-surface-variant">Kurinjippādi, Tamil Nadu, India</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h6 class="font-label-md text-primary uppercase">Email</h6>
+<p class="text-on-surface-variant">contact@arudhra.med</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h6 class="font-label-md text-primary uppercase">Phone / WhatsApp</h6>
+<p class="text-on-surface-variant">+91 98765 43210</p>
+</div>
+</div>
+</div>
+</div>
+<form class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/30 shadow-sm space-y-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/50 rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="John Doe" type="text">
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/50 rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="john@company.com" type="email">
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">Subject</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/50 rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="Clinical Opportunity" type="text">
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant">Message</label>
+<textarea class="w-full bg-surface-container-lowest border-outline-variant/50 rounded-lg p-3 focus:ring-primary focus:border-primary" placeholder="How can we work together?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-label-md hover:opacity-90 active:scale-[0.98] transition-all" type="submit">Send Message</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-low py-xl border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="text-center md:text-left">
+<div class="font-headline-sm text-headline-sm text-primary mb-2">K. Arudhra</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 K. Arudhra. Licensed BNYS Practitioner.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="mailto:contact@arudhra.med">Email</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple smooth scroll highlighting for nav
+        window.addEventListener('scroll', () => {
+            const sections = ['home', 'about', 'skills', 'projects', 'contact'];
+            const navLinks = document.querySelectorAll('header nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = document.getElementById(section).offsetTop;
+                if (pageYOffset >= sectionTop - 100) {
+                    current = section;
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                link.classList.add('text-on-surface-variant');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('text-primary', 'border-b-2', 'border-primary', 'pb-1');
+                    link.classList.remove('text-on-surface-variant');
+                }
+            });
+        });
+    </script>
+
+
+</body></html>
